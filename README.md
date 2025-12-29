@@ -51,4 +51,3 @@ Generate a static site:
 ```bash
 npm run generate
 ```
-
